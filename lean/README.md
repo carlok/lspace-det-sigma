@@ -16,8 +16,8 @@ knot theory, so those stay citations in the note.
 
 ## Building
 
-Pinned to Mathlib revision `0df444a360eaa60ab8c11dca51a86af692955474` with
-`leanprover/lean4:v4.33.1`, as recorded in `lean-toolchain` and `lake-manifest.json`.
+Pinned to Mathlib v4.37.1, revision `58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf`, with
+`leanprover/lean4:v4.37.1`, as recorded in `lean-toolchain` and `lake-manifest.json`.
 
 A Mathlib build is about 7 GB. If you already have one at this revision, point this project at it
 instead of fetching another:
