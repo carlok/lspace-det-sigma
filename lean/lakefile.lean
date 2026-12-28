@@ -6,7 +6,7 @@ package «K33Lattice» where
 
 require mathlib from git
   "https://github.com/leanprover-community/mathlib4.git" @
-  "0df444a360eaa60ab8c11dca51a86af692955474"
+  "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf"
 
 @[default_target]
 lean_lib «K33Lattice» where
